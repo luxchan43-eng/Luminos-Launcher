@@ -41,6 +41,7 @@
         android:theme="@style/AppTheme">
         <activity
             android:name=".MissingStorageActivity"
+            android:screenOrientation="sensorLandscape"
             android:exported="false" />
 
         <meta-data
@@ -49,6 +50,7 @@
 
         <activity
             android:name=".TestStorageActivity"
+            android:screenOrientation="sensorLandscape"
             android:exported="true"
             android:label="@string/app_short_name"
             android:launchMode="singleTop">
@@ -61,9 +63,11 @@
         <activity
             android:name=".LauncherActivity"
             android:label="@string/app_name"
+            android:screenOrientation="sensorLandscape"
             android:windowSoftInputMode="adjustResize"/>
         <activity
             android:name=".ImportControlActivity"
+            android:screenOrientation="sensorLandscape"
             android:configChanges="keyboard|keyboardHidden"
             android:exported="true"
             android:launchMode="singleInstance"
@@ -84,13 +88,16 @@
         </activity>
         <activity
             android:name=".FatalErrorActivity"
+            android:screenOrientation="sensorLandscape"
             android:configChanges="keyboardHidden|orientation|screenSize|keyboard|navigation"
             android:theme="@style/Theme.AppCompat.DayNight.Dialog" />
         <activity android:name=".ShowErrorActivity"
+            android:screenOrientation="sensorLandscape"
             android:configChanges="keyboardHidden|orientation|screenSize|keyboard|navigation"
             android:theme="@style/Theme.AppCompat.DayNight.Dialog" />
         <activity
             android:name=".ExitActivity"
+            android:screenOrientation="sensorLandscape"
             android:configChanges="keyboardHidden|orientation|screenSize|keyboard|navigation"
             android:theme="@style/Theme.AppCompat.DayNight.Dialog" />
         <activity
